@@ -1,0 +1,531 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    overflow-x: hidden;
+}
+
+.nav-item ul li a:hover {
+    color: rgb(17, 56, 17) !important;
+}
+.nav-item ul ul{
+    position: absolute;
+    display: none;
+    padding: 0px 10px;
+
+}
+.nav-item ul ul li{
+    position: relative;
+    margin: 3px 0px;
+}
+.nav-item ul ul li a {
+
+    width: 150px;
+    color: rgb(17, 56, 17);
+    top: 18px;
+    color: rgb(17, 56, 17);
+    left: -28px;
+
+}
+.navbar-nav .dropdown-menu ul {
+    position: absolute;
+    top: 40px;
+    right: 162px;
+    left: -172px;
+    padding: 0px;
+    border-radius: 5px;
+    box-shadow: 0 0 2px;
+    background-color: WHITE;
+
+}
+.nav-item ul li:hover >ul{
+    display: block;
+
+}
+.nav-item ul ul ul {
+    position: absolute;
+    padding: 0;
+    left: 100%;
+}
+
+.navbar-expand-lg .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+
+.container-fluid .img1 img{
+    margin-top: 12px;
+    margin-bottom: 12px;
+    margin-right: 12px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-right: 12px;
+}
+.carousel-inner::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: #00000063;
+    width: 100%;
+    height: 100%;
+}
+.translate-middle{
+    z-index: 9;
+}
+.About-us{
+    margin-top: 150px;
+}
+.About-us .col-8  img{
+    margin-left: 35px;
+    margin-top: -50px;
+}
+.About-us  .col-4{
+    margin-left: 687px;
+    margin-top: -725px;
+    padding-top: 7rem;
+} 
+.col-4   .title {
+    margin-top: -120px;
+}
+.col-4  .title  h3{
+    color: #ccd0d3;
+    font-size: 23px;
+    font-family: "Open Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, 
+    "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", 
+    "Noto Color Emoji";
+    text-transform: uppercase;
+    font-weight: 300;
+    margin-bottom: 15px;
+
+}
+.col-4  .title  h2{
+    color: white;
+    font-family: "Marcellus", sans-serif;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+.col-4 .title p{
+    color: #ccd0d3;
+    font-size: 16px;
+    margin-bottom: 55px;
+}
+.main-section {
+    margin-left: 26px;
+}
+.main-section .icon {
+    margin-right: 10px;
+    margin-left: -25px;
+    margin-bottom: -40px;
+}
+.main-section .icon i{
+    color: white;
+    font-size: 30px;
+}
+.main-section .text{
+    margin-left: 25px;
+}
+.text h4{
+    color: white;
+    font-family: "Marcellus", sans-serif;
+    font-size: 22px;
+    margin-bottom: 2px;
+}
+.text p{
+    color: #ccd0d3;
+    margin-bottom: 50px;
+}
+.Better {
+    margin-top: 215px;
+}
+.Better .col-4{
+    margin-bottom: 0px;
+    margin-left: 15px;
+}
+.Better .col-8  img{
+    margin-left: 535px;
+    margin-top: -485px;
+}
+.col-4 .text1{
+    margin-left: 25px;
+}
+.col-4 .icon-1{
+    margin-left: -25px;
+    margin-bottom: -25px;
+}
+.col-4 .icon-1 i{
+    color: #008000;
+    font-size: 15px;
+}
+.col-4 h2{
+    color: #008000;
+    font-family: "Marcellus", sans-serif;
+    font-size: 35px;
+    margin-top: 12px;
+    margin-bottom: 27px;
+}
+.col-4 p{
+    color: #000000;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+.col-4 .text1 p{
+    color: #000000;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.col-4 button{
+    margin-top: 20px;
+}
+.black-section{
+    margin-top: 70px;
+}
+.card{
+    display: flex;
+    overflow: hidden;
+}
+.card img{
+    transform: scale(1);
+    transition: .3s;
+}
+.card:hover img{
+    transform: scale(1.3);
+}
+.title1 {
+    color: #ffffff;
+    margin-top: -435px;
+}
+.title1 h3{
+    color: #a5a4a4;
+    margin-left: 60px;
+    margin-top: 12px;
+    margin-bottom: 20px;
+}
+
+.title1 h2{
+    color: white;
+    margin-left: 60px;
+    font-family: "Marcellus", sans-serif;
+    margin-bottom: 55px;
+}
+.black {
+    margin-bottom: 90px;
+}
+
+.Testimonials  h2{
+    font-size: 28px;
+    font-weight: 500;
+    margin-bottom: 17px;
+    color: #2d465e;
+    font-family: "Marcellus", sans-serif;
+}
+.Testimonials h1{
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 50px;
+    color: #000000;
+    font-family: "Marcellus", sans-serif;
+}
+.profile{
+    margin-bottom: 4.5rem !important;
+}
+.profile .img2  img{
+    border-radius: 100%;
+    width: 100px;
+}
+.profile h4{
+    color: #008000;
+    font-size: 21px;
+    margin-bottom: 20px;
+    margin-top: 18px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.profile-1 .img2  img{
+    border-radius: 100%;
+    width: 100px;
+}
+.proflie-text{
+    margin-bottom: 55px;
+    margin-top: 65px;
+}
+.card-body .card-title{
+    padding: 10px;
+    color: #2d465e;
+    margin-bottom: 0px;
+}
+.card-body .card-title:hover{
+    color: #008000;
+}
+.post1{
+    margin-bottom: 20px;
+}
+.post-name1 .icon{
+    margin-left: 27px;
+}
+.post-name1 .icon i{
+    color: #008000;
+}
+.post-name2 .icon i{
+    color: #008000;
+}
+.post-name1 .text-name1 h6 {
+    margin-left: 58px;
+    margin-top: -24px;
+}
+.post-name2 .icon2 i{
+    color: #008000;
+}
+.post-name2 .icon2{
+    margin-left: 185px;
+    margin-top: -30px;
+}
+.post-name2 .text-name2 h6 {
+    margin-left: 220px;
+    margin-top: -24px;
+}
+.post-name0 .icon i{
+    color: #008000;
+}
+.post-name0 .text-name0 h6 {
+    margin-left: 60px;
+    margin-top: -24px;
+}
+.post-name01 .icon i{
+    color: #008000;
+}
+.post-name0 .icon{
+    margin-left: 27px;
+}
+.post-name01 .icon{
+    margin-left: 208px;
+    margin-top: -30px;
+}
+.post-name01 .text-name01 h6 {
+    margin-left: 240px;
+    margin-top: -24px;
+}
+.card-footer .text-muted{
+    margin-left: 12px;
+    font-size: 16px;
+    margin: 10px;
+}
+.card-footer .text-muted i{
+    margin-left: 10px;
+}
+.card-footer .text-muted1{
+    margin-left: 12px;
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+    margin-left: 21px;
+}
+.card-footer .text-muted1 i{
+    margin-left: 10px;
+}
+.image{
+    display: flex;
+    overflow: hidden;
+}
+.image img{
+    transform: scale(1);
+    transition: .3s;
+}
+.image:hover img{
+    transform: scale(1.3);
+}
+
+.card .button .btn{
+    margin-top: 0px;
+    margin-left: 99px;
+    margin-right: -172px;
+    border-radius: 0px;
+}
+.card .btn .btn{
+    margin-top: 0px;
+    margin-left: 51px;
+    margin-right: -172px;
+    border-radius: 0px;
+}
+.card .bton .btn{
+    margin-top: 0px;
+    margin-left: 55px;
+    margin-right: -172px;
+    border-radius: 0px;
+}
+.post-name1 .slash{
+    margin-top: 10px;
+}
+.post-name1 span{
+    margin-left: 10px;
+}
+.card-footer h5{
+    color: #a5a4a4 !important;
+
+}
+.card-footer h5:hover{
+    color: #008000 !important;
+    
+}
+.white-section {
+    margin-top: 5%;
+    margin-bottom: 50px;
+}
+.Subscribe{
+    padding-top: 60px;
+}
+.Subscribe h3{
+    font-weight: 300;
+    text-transform: uppercase;
+    color: #2d465e;
+    font-family: "Marcellus", sans-serif;
+    margin-bottom: 8px;
+}
+.Subscribe h6{
+    font-weight: 500;
+    font-size: 20px;
+    color: #8d8b8b;
+    margin-bottom: 8px;
+}
+.serach{
+    margin-top: 57px;
+    margin-left: 10px;
+}
+.form-control{
+    width: 438px !important;
+    height: 70px !important;
+    border-radius: 0px !important;
+}
+.bun{
+    margin-left: -8px;
+    width: 28% !important;
+    border-radius: 0px !important;
+}
+.bun:hover{
+    background-color: #fff !important;
+    border-color: #fff !important;
+    color: #fff !important;
+}
+
+.footer-AgriCulture{
+    margin: 10px;
+    padding-top: 45px;
+    margin-left: 25px;
+}
+.footer-AgriCulture h3{
+    margin-bottom: 35px;
+}
+.footer-AgriCulture p{
+    font-family: "Marcellus", sans-serif;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.footer-AgriCulture  .phone-emali .first{
+    margin-top: 25px;
+}
+.footer-AgriCulture  .phone-emali .first p{
+    margin-bottom: 8px;
+}
+.footer-AgriCulture  .phone-emali .first p strong{
+    font-size: 15px;
+}
+.footer-AgriCulture  .phone-emali  p strong{
+    font-size: 15px;
+}
+.col-2 ul li a{
+    text-decoration: none;
+    color: #ffffff;
+}
+.Useful-Links{
+    padding-top: 45px;
+    margin-top: 17px;
+}
+.Useful-Links ul{
+    margin-left: -32px;
+}
+.Useful-Links ul li{
+    margin-bottom: 12px;
+}
+.Useful-Links h4 {
+    margin-bottom: 40px;
+    font-size: 17px;
+    font-weight: 600;
+    font-family:  "Marcellus", sans-serif;
+    color: #ffffff;
+}
+.Useful-Links ul li a{
+    color: #ffffff;
+}
+.Useful-Links ul li a:hover{
+    color: #008000;
+}
+.Useful-Links .line {
+    width: 30px;
+    height: 3px;
+    background: #008000;
+    margin-top: -31px;
+    border-radius: 0px;
+    margin-bottom: 12px;
+}
+.card-footer .block{
+    background-color: #000000;
+    width: 100%;
+    height: 100px;
+}
+.Copyright {
+    color: #ffffff;
+}
+span{
+    color: #ffffff;
+}
+span h6{
+    margin-left: 95px;
+    margin-top: -22px;
+    font-size: 19px;
+}
+.footer1{
+    padding-top: 25px;
+    margin-left: 25px;
+}
+.footer-icon{
+    margin-left: 59px;
+    padding-top: 22px;
+}
+.footer-icon{
+    margin-left: 80%;
+    padding-top: -39px;
+    margin-top: -65px;
+    margin-right: 25px;
+}
+
+.footer-icon a{
+    font-size: 18px;
+    display: inline-block;
+    background: #252525;
+    color: #008000;
+    line-height: 1;
+    padding: 8px 0;
+    margin-right: 7px;
+    border-radius: 4px;
+    text-align: center;
+    width: 36px;
+    height: 36px;
+    transition: 0.3s;
+    margin-top: -38px;
+
+}
+.footer-icon a:hover{
+    background: #2ea356;
+    color: #fff;
+}
